@@ -4,12 +4,16 @@ server:
 spring:
   application:
     name: email
+  profiles:
+    active: dev
 
 kafka:
   consumer:
-    bootstrap-servers: localhost:9092
+    bootstrap-servers: kafka-1:9090,kafka-2:9090,kafka-3:9090
     group-id: order-created-events
     trusted-packages: pl.alex.email.domain.event
+    dlt-retry-backoff-interval: 5000
+    dlt-retry-max-attempts: 3
   topic:
     orders:
       name: order-created-topic
