@@ -13,4 +13,8 @@ public class ConsumerConfiguration {
     private String groupId;
     private String trustedPackages;
 
+    //    DLT
+    private Integer dltRetryBackoffInterval;
+    private Integer dltRetryMaxAttempts;
+
 }
