@@ -8,13 +8,13 @@ spring:
 kafka:
   consumer:
     bootstrap-servers: localhost:9092
-    group-id: order-created-events
     trusted-packages: pl.alex.email.domain.event
     dlt-retry-backoff-interval: 5000
     dlt-retry-max-attempts: 3
   topic:
     orders:
       name: order-created-topic
+      group-id: order-created-events
       partitions: 3
       replicas: 3
 

@@ -19,7 +19,8 @@ import tools.jackson.databind.ObjectMapper;
 @FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 @KafkaListener(
         topics = {"${kafka.topic.orders.name}"},
-        containerFactory = "kafkaListenerContainerFactory")
+        containerFactory = "kafkaListenerContainerFactory",
+        groupId = "${kafka.topic.orders.group-id}")
 public class OrderCreatedConsumer {
 
     CreateOrderHandler createOrderHandler;
