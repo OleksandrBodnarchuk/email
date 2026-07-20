@@ -1,10 +1,10 @@
-package pl.alex.notification.adapter.out.persistence.processed;
+package pl.alex.notification.adapter.out.persistence;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
-import pl.alex.notification.adapter.out.persistence.processed.entity.ProcessedMessageEntity;
+import pl.alex.notification.adapter.out.persistence.entity.ProcessedMessageEntity;
 
 import java.time.Instant;
 

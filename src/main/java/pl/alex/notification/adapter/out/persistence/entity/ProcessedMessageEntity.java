@@ -1,4 +1,4 @@
-package pl.alex.notification.adapter.out.persistence.processed.entity;
+package pl.alex.notification.adapter.out.persistence.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
