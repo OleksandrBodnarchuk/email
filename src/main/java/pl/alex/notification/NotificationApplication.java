@@ -1,13 +1,13 @@
-package pl.alex.email;
+package pl.alex.notification;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class EmailApplication {
+public class NotificationApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(EmailApplication.class, args);
+        SpringApplication.run(NotificationApplication.class, args);
     }
 
 }

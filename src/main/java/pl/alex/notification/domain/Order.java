@@ -1,25 +1,23 @@
-package pl.alex.email.domain;
+package pl.alex.notification.domain;
 
+import lombok.Builder;
 import lombok.Data;
 import lombok.Value;
-import pl.alex.email.domain.event.OrderCreatedEvent;
 
 import java.math.BigDecimal;
-import java.util.UUID;
 
 @Data
 @Value
+@Builder
 public class Order {
 
-    UUID id;
     String name;
     BigDecimal price;
     Integer quantity;
     OrderStatus status;
 
     public static Order from(OrderCreatedEvent orderCreatedEvent) {
-        return new Order(orderCreatedEvent.getId(),
-                orderCreatedEvent.getName(),
+        return new Order(orderCreatedEvent.getName(),
                 orderCreatedEvent.getPrice(),
                 orderCreatedEvent.getQuantity(),
                 orderCreatedEvent.getStatus()
