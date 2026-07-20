@@ -1,4 +1,4 @@
-package pl.alex.email.config;
+package pl.alex.notification.config;
 
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
@@ -17,8 +17,8 @@ import org.springframework.kafka.listener.DefaultErrorHandler;
 import org.springframework.kafka.support.serializer.ErrorHandlingDeserializer;
 import org.springframework.kafka.support.serializer.JacksonJsonSerializer;
 import org.springframework.util.backoff.FixedBackOff;
-import pl.alex.email.adapter.in.kafka.error.NotRetryableException;
-import pl.alex.email.adapter.in.kafka.error.RetryableException;
+import pl.alex.notification.adapter.in.kafka.error.NotRetryableException;
+import pl.alex.notification.adapter.in.kafka.error.RetryableException;
 
 import java.util.HashMap;
 import java.util.Map;

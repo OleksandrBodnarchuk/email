@@ -1,4 +1,4 @@
-package pl.alex.email.adapter.in.kafka.error;
+package pl.alex.notification.adapter.in.kafka.error;
 
 public class RetryableException extends RuntimeException {
 

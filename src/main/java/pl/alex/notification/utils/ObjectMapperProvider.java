@@ -1,4 +1,4 @@
-package pl.alex.email.utils;
+package pl.alex.notification.utils;
 
 import tools.jackson.databind.ObjectMapper;
 
